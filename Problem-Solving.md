@@ -24,7 +24,7 @@
  * [큐](Problem-Solving-큐)
 * 재귀 호출
 * [정렬](Problem-Solving-정렬)
-* 완전 탐색 (초급)
+* [완전 탐색 (초급)](Problem-Solving-완전-탐색-초급)
 * 분할 정복
  * 이분 탐색
 * 트리 (초급)
