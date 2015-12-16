@@ -18,10 +18,10 @@
  * [소수](Problem-Solving-소수)
  * [유클리드 알고리즘](Problem-Solving-유클리드-알고리즘)
 * 선형 자료구조
- * 배열
- * 리스트
- * 스택
- * 큐
+ * [배열](Problem-Solving-배열)
+ * [리스트](Problem-Solving-리스트)
+ * [스택](Problem-Solving-스택)
+ * [큐](Problem-Solving-큐)
 * 재귀 호출
 * 정렬
  * O(N^2) 정렬
