@@ -7,5 +7,6 @@
 ## 문제 풀어보기
 
 * [DFS와 BFS](https://www.acmicpc.net/problem/1260)
+* [알파벳](https://www.acmicpc.net/problem/1987)
 * [나이트의 이동](https://www.acmicpc.net/problem/7562)
 * [1로 만들기](https://www.acmicpc.net/problem/1463)
