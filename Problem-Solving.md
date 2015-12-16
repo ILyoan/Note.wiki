@@ -5,7 +5,7 @@
 ## 목차
 
 1. 입문
- * [Big-O 표기법](Big-O-표기법)
+ * [Big-O 표기법](Problem-Solving---Big-O-표기법)
  * [입출력](Problem-Solving---입출력)
  * [데이터 표현](PS-Data-Representation)
  * [조건문](PS-loop)
