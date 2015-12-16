@@ -14,5 +14,6 @@
 * [미로탐색](https://www.acmicpc.net/problem/2178)
 * [줄세우기](https://www.acmicpc.net/problem/2252)
 * [플로이드](https://www.acmicpc.net/problem/11404)
+* [안전영역](https://www.acmicpc.net/problem/2468)
 
 
