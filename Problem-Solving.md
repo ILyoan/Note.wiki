@@ -5,17 +5,17 @@
 ## 목차
 
 ### 입문
-* [문제 해결 과정](Problem-Solving-/-문제-해결-과정)
-* [Big-O 표기법](Problem-Solving:-Big-O-표기법)
-* [입출력](Problem-Solving:-입출력)
-* [데이터 표현](Problem-Solving:-데이터-표현)
-* [입문 문제 풀어보기](Problem-Solving:-입문-문제-풀어보기)
+* [문제 해결 과정](Problem-Solving-문제-해결-과정)
+* [Big-O 표기법](Problem-Solving-Big-O-표기법)
+* [입출력](Problem-Solving-입출력)
+* [데이터 표현](Problem-Solving-데이터-표현)
+* [입문 문제 풀어보기](Problem-Solving-입문-문제-풀어보기)
 
 ### 초급
 
 * 정수론 (초급)
- * 나머지 연산(Problem-Solving:-나머지-연산)
- * 소수(Problem-Solving:-소수)
+ * 나머지 연산(Problem-Solving-나머지-연산)
+ * 소수(Problem-Solving-소수)
  * 유클리드 알고리즘
 * 선형 자료구조
  * 배열
@@ -38,7 +38,7 @@
  * 그래프 이론 (초급)
  * 그래프 표현
  * DFS
- * [BFS](Problem-Solving:-BFS)
+ * [BFS](Problem-Solving-BFS)
  * 그래프 연결성
  * 최단 거리
  * DAG
