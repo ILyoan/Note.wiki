@@ -7,3 +7,4 @@
 ## 문제 풀어보기
 
 * [GCD 합](https://www.acmicpc.net/problem/9613)
+* [LCM](https://www.acmicpc.net/problem/5347)
