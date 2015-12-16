@@ -12,3 +12,4 @@
 * [숫자의 합](https://www.acmicpc.net/problem/11720)
 * [그대로 출력하기](https://www.acmicpc.net/problem/11719)
 * [열 개씩 끊어 출력하기](https://www.acmicpc.net/problem/11721)
+* [구구단](https://www.acmicpc.net/problem/2739)
