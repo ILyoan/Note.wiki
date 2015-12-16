@@ -23,7 +23,7 @@
  * [스택](Problem-Solving-스택)
  * [큐](Problem-Solving-큐)
 * 재귀 호출
-* 정렬
+* [정렬](Problem-Solving-정렬)
  * O(N^2) 정렬
  * O(N log N) 정렬
  * O(N) 정렬
