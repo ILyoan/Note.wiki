@@ -5,7 +5,7 @@
 ## 목차
 
 ### 입문
-
+* [문제 해결 과정](Problem-Solving---문제-해결-과정)
 * [Big-O 표기법](Problem-Solving---Big-O-표기법)
 * [입출력](Problem-Solving---입출력)
 * [데이터 표현](Problem-Solving---데이터-표현)
