@@ -12,5 +12,6 @@
 
 * [작업](https://www.acmicpc.net/problem/2056)
 * [미로탐색](https://www.acmicpc.net/problem/2178)
+* [줄세우기](https://www.acmicpc.net/problem/2252)
 
 
