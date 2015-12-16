@@ -7,3 +7,4 @@
 * [수 찾기](https://www.acmicpc.net/problem/1920)
 * [암기왕](https://www.acmicpc.net/problem/2776)
 * [숫자 카드](https://www.acmicpc.net/problem/10815)
+* [대표값](https://www.acmicpc.net/problem/2592)
