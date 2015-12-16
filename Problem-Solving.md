@@ -24,10 +24,6 @@
  * [큐](Problem-Solving-큐)
 * 재귀 호출
 * [정렬](Problem-Solving-정렬)
- * O(N^2) 정렬
- * O(N log N) 정렬
- * O(N) 정렬
- * [정렬 문제 풀어보기](Problem-Solving-정렬-문제-풀어보기)
 * 완전 탐색 (초급)
 * 분할 정복
  * 이분 탐색
