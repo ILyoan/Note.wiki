@@ -1,4 +1,11 @@
-### 문제 풀어보기
+## 다루어야 할 내용
 
+* DFS
+* BFS
+* 언제 어떤 탐색 방법을 사용해야 하는지
+
+## 문제 풀어보기
+
+* [DFS와 BFS](https://www.acmicpc.net/problem/1260)
 * [나이트의 이동](https://www.acmicpc.net/problem/7562)
 * [1로 만들기](https://www.acmicpc.net/problem/1463)
