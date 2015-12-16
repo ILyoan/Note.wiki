@@ -34,8 +34,7 @@
 * 그래프 (초급)
  * 그래프 이론 (초급)
  * 그래프 표현
- * DFS
- * [BFS](Problem-Solving-BFS)
+ * [DFS and BFS](Problem-Solving-DFS-and-BFS)
  * 그래프 연결성
  * 최단 거리
  * DAG
