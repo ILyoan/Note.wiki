@@ -5,4 +5,3 @@
 * [별찍기-8](https://www.acmicpc.net/problem/2445)
 * [시험점수](https://www.acmicpc.net/problem/9498)
 * [2007년](https://www.acmicpc.net/problem/1924)
-* [소용돌이 예쁘게 출력하기](https://www.acmicpc.net/problem/1022)
