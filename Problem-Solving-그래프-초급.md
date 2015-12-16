@@ -9,3 +9,6 @@
 * DAG & 위상정렬
 
 ## 문제 풀어보기
+
+* [작업](https://www.acmicpc.net/problem/2056)
+
