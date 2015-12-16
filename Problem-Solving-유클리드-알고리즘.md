@@ -7,5 +7,5 @@
 ## 문제 풀어보기
 
 * [GCD 합](https://www.acmicpc.net/problem/9613)
-* [LCM](https://www.acmicpc.net/problem/5347)
 * [최소공배수](https://www.acmicpc.net/problem/1934)
+* [LCM(1,2,..,n)](https://www.acmicpc.net/problem/11690)
