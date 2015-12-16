@@ -28,7 +28,7 @@
 * 분할 정복
  * [이분 탐색](Problem-Solving-이분-탐색)
 * [트리 (초급)](Problem-Solving-트리-초급)
-* 그래프 (초급)
+* [그래프 (초급)](Problem-Solving-그래프-초급)
  * 그래프 이론 (초급)
  * 그래프 표현 (초급)
  * [DFS and BFS](Problem-Solving-DFS-and-BFS)
