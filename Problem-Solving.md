@@ -27,15 +27,9 @@
 * [완전 탐색 (초급)](Problem-Solving-완전-탐색-초급)
 * 분할 정복
  * [이분 탐색](Problem-Solving-이분-탐색)
+* [DFS and BFS](Problem-Solving-DFS-and-BFS)
 * [트리 (초급)](Problem-Solving-트리-초급)
 * [그래프 (초급)](Problem-Solving-그래프-초급)
- * 그래프 이론 (초급)
- * 그래프 표현 (초급)
- * [DFS and BFS](Problem-Solving-DFS-and-BFS)
- * 그래프 연결성
- * 최단 거리
- * DAG
- * 위상 정렬
 * [DP (초급)](Problem-Solving-DP-초급)
 
 ## 모범 답안
