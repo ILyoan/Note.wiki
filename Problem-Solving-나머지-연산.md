@@ -7,4 +7,4 @@
 
 * [나머지](https://www.acmicpc.net/problem/10430)
 * [합](https://www.acmicpc.net/problem/1492)
-* [피보나치 수 6](https://www.acmicpc.net/problem/11444)
+* [이항계수 2](https://www.acmicpc.net/problem/11051)
