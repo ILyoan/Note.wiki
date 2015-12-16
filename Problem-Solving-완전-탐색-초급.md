@@ -6,3 +6,4 @@
 
 * [알파벳](https://www.acmicpc.net/problem/1987)
 * [컨닝](https://www.acmicpc.net/problem/1014)
+* [감시카메라](https://www.acmicpc.net/problem/10060)
