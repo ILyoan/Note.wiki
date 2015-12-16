@@ -7,3 +7,4 @@
 # 문제 풀어보기
 
 * [소수 구하기](https://www.acmicpc.net/problem/1929)
+* [소인수분해](https://www.acmicpc.net/problem/11653)
