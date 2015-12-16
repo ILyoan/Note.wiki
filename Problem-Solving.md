@@ -14,9 +14,9 @@
 ### 초급
 
 * 정수론 (초급)
- * 나머지 연산(Problem-Solving-나머지-연산)
- * 소수(Problem-Solving-소수)
- * 유클리드 알고리즘
+ * [나머지 연산](Problem-Solving-나머지-연산)
+ * [소수](Problem-Solving-소수)
+ * [유클리드 알고리즘](Problem-Solving-유클리드-알고리즘)
 * 선형 자료구조
  * 배열
  * 리스트
