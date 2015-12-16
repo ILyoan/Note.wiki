@@ -1,5 +1,10 @@
 ## 입출력
 
+### 다루어야 할 내용
+
+* 입출력 방법
+* 입력 스트림과 출력 스트림은 별개
+
 ### 문제 풀어보기
 
 * [Hello World!](https://www.acmicpc.net/problem/2557)
