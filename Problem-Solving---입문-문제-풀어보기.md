@@ -5,3 +5,4 @@
 * [별찍기-8](https://www.acmicpc.net/problem/2445)
 * [시험점수](https://www.acmicpc.net/problem/9498)
 * [2007년](https://www.acmicpc.net/problem/1924)
+* [세로읽기](https://www.acmicpc.net/problem/10798)
