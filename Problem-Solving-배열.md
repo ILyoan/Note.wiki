@@ -4,4 +4,5 @@
 
 ## 문제 풀어보기
 
-* 수 찾기(https://www.acmicpc.net/problem/1920)
+* [수 찾기](https://www.acmicpc.net/problem/1920)
+* [암기왕](https://www.acmicpc.net/problem/2776)
