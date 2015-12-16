@@ -5,9 +5,9 @@
 ## 목차
 
 1. 입문
- * Big-O 표기법
- * 입출력
- * 데이터 표현
- * 조건문
- * 반복문
- * 입문 문제 풀어보기
+ * [Big-O 표기법](PS-Big-O)
+ * [입출력](PS-input-output)
+ * [데이터 표현](PS-Data-Representation)
+ * [조건문](PS-loop)
+ * [반복문](PS-if)
+ * [입문 문제 풀어보기](PS-problems-for-introduction)
