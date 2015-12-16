@@ -7,7 +7,7 @@
 1. 입문
  * [Big-O 표기법](Problem-Solving---Big-O-표기법)
  * [입출력](Problem-Solving---입출력)
- * [데이터 표현](PS-Data-Representation)
+ * [데이터 표현](Problem-Solving---데이터-표현)
  * [조건문](PS-loop)
  * [반복문](PS-if)
  * [입문 문제 풀어보기](PS-problems-for-introduction)
