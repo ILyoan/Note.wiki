@@ -11,7 +11,7 @@
 ### 문제 풀어보기
 
 * [아스키 코드](https://www.acmicpc.net/problem/11654)
-* [세로읽기](https://www.acmicpc.net/problem/1110)
+* [세로읽기](https://www.acmicpc.net/problem/10798)
 * [진법 변환](https://www.acmicpc.net/problem/2745)
 * [36진수](https://www.acmicpc.net/problem/1036)
 * [더하기 사이클](https://www.acmicpc.net/problem/1110)
