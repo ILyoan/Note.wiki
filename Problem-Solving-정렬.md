@@ -8,3 +8,4 @@
 
 * [배열 합치기](https://www.acmicpc.net/problem/11728)
 * [좌표 정렬하기](https://www.acmicpc.net/problem/11650)
+* [수 정렬하기 3](https://www.acmicpc.net/problem/10989)
