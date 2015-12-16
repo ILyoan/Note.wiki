@@ -10,3 +10,4 @@
 * [알파벳](https://www.acmicpc.net/problem/1987)
 * [나이트의 이동](https://www.acmicpc.net/problem/7562)
 * [1로 만들기](https://www.acmicpc.net/problem/1463)
+* [미로탐색](https://www.acmicpc.net/problem/2178)
