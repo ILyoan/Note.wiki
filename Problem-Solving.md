@@ -39,7 +39,7 @@
  * 최단 거리
  * DAG
  * 위상 정렬
-* DP (초급)
+* [DP (초급)](Problem-Solving-DP-초급)
 
 ## 모범 답안
 
