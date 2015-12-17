@@ -9,7 +9,7 @@
 * [알파벳](https://www.acmicpc.net/problem/1987)
 * [컨닝](https://www.acmicpc.net/problem/1014)
 * [감시카메라](https://www.acmicpc.net/problem/10060)
-* [소수의 연속합](https://www.acmicpc.net/problem/1644)
 * [골드바흐의 추측](https://www.acmicpc.net/problem/6588)
 * [1,2,3 더하기](https://www.acmicpc.net/problem/9095)
 * [수들의 합 2](https://www.acmicpc.net/problem/2003)
+* [소수의 연속합](https://www.acmicpc.net/problem/1644)
