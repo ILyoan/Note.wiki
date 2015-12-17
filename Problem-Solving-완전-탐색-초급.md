@@ -14,3 +14,4 @@
 * [1,2,3 더하기](https://www.acmicpc.net/problem/9095)
 * [수들의 합 2](https://www.acmicpc.net/problem/2003)
 * [소수의 연속합](https://www.acmicpc.net/problem/1644)
+* [숫자 야구](https://www.acmicpc.net/problem/2503)
