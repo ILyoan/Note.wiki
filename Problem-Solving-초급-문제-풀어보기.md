@@ -1,5 +1,6 @@
 ## 초급 문제 풀어보기
 
+* [숫자의 개수](https://www.acmicpc.net/problem/2577)
 * [싸이클](https://www.acmicpc.net/problem/2526)
 * [직사각형](https://www.acmicpc.net/problem/2527)
 * [지능형 기차](https://www.acmicpc.net/problem/2455)
