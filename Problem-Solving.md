@@ -19,7 +19,7 @@
  * [유클리드 알고리즘](Problem-Solving-유클리드-알고리즘)
 * 선형 자료구조
  * [배열](Problem-Solving-배열)
- * [구간합](Problem-Solving-구간합)
+ * [구간 합](Problem-Solving-구간-합)
  * [리스트](Problem-Solving-리스트)
  * [스택](Problem-Solving-스택)
  * [큐](Problem-Solving-큐)
