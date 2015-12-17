@@ -7,3 +7,4 @@
 ## 문제 풀어보기
 
 * [하노이 탑 이동 순서](https://www.acmicpc.net/problem/11729)
+* [괄호의 값](https://www.acmicpc.net/problem/2504)
