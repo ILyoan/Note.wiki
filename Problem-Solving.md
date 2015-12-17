@@ -32,6 +32,7 @@
 * [트리 (초급)](Problem-Solving-트리-초급)
 * [그래프 (초급)](Problem-Solving-그래프-초급)
 * [DP (초급)](Problem-Solving-DP-초급)
+* [초급 문제 풀어보기](Problem-Solving-초급-문제-풀어보기)
 
 ## 모범 답안
 
