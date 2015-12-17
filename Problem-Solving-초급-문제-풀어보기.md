@@ -7,4 +7,5 @@
 * [색종이](https://www.acmicpc.net/problem/2563)
 * [경비원](https://www.acmicpc.net/problem/2564)
 * [빙고](https://www.acmicpc.net/problem/2578)
+* [비슷한 단어](https://www.acmicpc.net/problem/2607)
 
