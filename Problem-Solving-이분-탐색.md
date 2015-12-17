@@ -9,3 +9,4 @@
 * [예산](https://www.acmicpc.net/problem/10989)
 * [랜선 자르기](https://www.acmicpc.net/problem/1654)
 * [숫자 카드](https://www.acmicpc.net/problem/10815)
+* [숫자 카드 2](https://www.acmicpc.net/problem/10816)
