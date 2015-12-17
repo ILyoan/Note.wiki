@@ -15,3 +15,4 @@
 * [수들의 합 2](https://www.acmicpc.net/problem/2003)
 * [소수의 연속합](https://www.acmicpc.net/problem/1644)
 * [숫자 야구](https://www.acmicpc.net/problem/2503)
+* [비숍](https://www.acmicpc.net/problem/1799)
