@@ -8,4 +8,3 @@
 
 * [GCD 합](https://www.acmicpc.net/problem/9613)
 * [최소공배수](https://www.acmicpc.net/problem/1934)
-* [LCM(1,2,..,n)](https://www.acmicpc.net/problem/11690)
