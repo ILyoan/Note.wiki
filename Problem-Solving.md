@@ -25,7 +25,7 @@
 * [재귀 호출](Problem-Solving-재귀-호출)
 * [정렬](Problem-Solving-정렬)
 * [완전 탐색 (초급)](Problem-Solving-완전-탐색-초급)
-* 분할 정복
+* [분할 정복](Problem-Solving-분할 정복)
  * [이분 탐색](Problem-Solving-이분-탐색)
 * [DFS and BFS](Problem-Solving-DFS-and-BFS)
 * [트리 (초급)](Problem-Solving-트리-초급)
