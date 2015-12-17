@@ -4,6 +4,9 @@
  * 부분 최적해 구조 (optimal substructures)
  * 겹치는 부분 문제 (overlapping sub-problems)
 * DP인지 의심하기
+* DP구현 방법
+ * top-down
+ * bottom-up
 * DP를 잘 하는 방법
 
 ## 문제 풀어보기
