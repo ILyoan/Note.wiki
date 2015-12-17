@@ -22,5 +22,5 @@
 * [운동](https://www.acmicpc.net/problem/1956)
 * [안전영역](https://www.acmicpc.net/problem/2468)
 * [연결요소](https://www.acmicpc.net/problem/11724)
-
+* [바이러스](https://www.acmicpc.net/problem/2606)
 
