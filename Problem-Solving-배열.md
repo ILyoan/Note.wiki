@@ -4,7 +4,6 @@
 
 ## 문제 풀어보기
 
-* [암기왕](https://www.acmicpc.net/problem/2776)
 * [숫자 카드](https://www.acmicpc.net/problem/10815)
 * [숫자 카드 2](https://www.acmicpc.net/problem/10816)
 * [대표값](https://www.acmicpc.net/problem/2592)
