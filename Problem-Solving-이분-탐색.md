@@ -7,5 +7,4 @@
 ## 문제 풀어보기
 
 * [예산](https://www.acmicpc.net/problem/10989)
-* [빙산](https://www.acmicpc.net/problem/2573)
 * [랜선 자르기](https://www.acmicpc.net/problem/1654)
