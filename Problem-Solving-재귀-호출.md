@@ -2,7 +2,7 @@
 
 * 수학적 귀납법과 재귀 호출
 * 재귀호출 구현 방법
-* Memoization
+* Memoization -> DP
 
 ## 문제 풀어보기
 
