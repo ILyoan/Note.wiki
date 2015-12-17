@@ -7,6 +7,7 @@
 ## 문제 풀어보기
 
 * [알파벳](https://www.acmicpc.net/problem/1987)
+* [덩치](https://www.acmicpc.net/problem/7568)
 * [컨닝](https://www.acmicpc.net/problem/1014)
 * [감시카메라](https://www.acmicpc.net/problem/10060)
 * [골드바흐의 추측](https://www.acmicpc.net/problem/6588)
