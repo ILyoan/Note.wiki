@@ -6,4 +6,5 @@
 * [별찍기-6](https://www.acmicpc.net/problem/2443)
 * [별찍기-8](https://www.acmicpc.net/problem/2445)
 * [2007년](https://www.acmicpc.net/problem/1924)
+* [10부제](https://www.acmicpc.net/problem/10797)
 * [세로읽기](https://www.acmicpc.net/problem/10798)
