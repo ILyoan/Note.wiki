@@ -6,12 +6,12 @@
 
 ## 문제 풀어보기
 
+* [1,2,3 더하기](https://www.acmicpc.net/problem/9095)
+* [숫자 야구](https://www.acmicpc.net/problem/2503)
 * [덩치](https://www.acmicpc.net/problem/7568)
 * [컨닝](https://www.acmicpc.net/problem/1014)
 * [감시카메라](https://www.acmicpc.net/problem/10060)
 * [골드바흐의 추측](https://www.acmicpc.net/problem/6588)
-* [1,2,3 더하기](https://www.acmicpc.net/problem/9095)
 * [소수의 연속합](https://www.acmicpc.net/problem/1644)
-* [숫자 야구](https://www.acmicpc.net/problem/2503)
 * [비숍](https://www.acmicpc.net/problem/1799)
 * [일곱 난쟁이](https://www.acmicpc.net/problem/2309)
