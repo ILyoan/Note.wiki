@@ -6,7 +6,6 @@
 
 ## 문제 풀어보기
 
-* [1,2,3 더하기](https://www.acmicpc.net/problem/9095)
 * [숫자 야구](https://www.acmicpc.net/problem/2503)
 * [덩치](https://www.acmicpc.net/problem/7568)
 * [컨닝](https://www.acmicpc.net/problem/1014)
