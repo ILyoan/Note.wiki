@@ -8,7 +8,6 @@
 
 * [덩치](https://www.acmicpc.net/problem/7568)
 * [숫자 야구](https://www.acmicpc.net/problem/2503)
-* [컨닝](https://www.acmicpc.net/problem/1014)
 * [감시카메라](https://www.acmicpc.net/problem/10060)
 * [골드바흐의 추측](https://www.acmicpc.net/problem/6588)
 * [소수의 연속합](https://www.acmicpc.net/problem/1644)
