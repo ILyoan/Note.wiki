@@ -10,5 +10,4 @@
 * [숫자 야구](https://www.acmicpc.net/problem/2503)
 * [골드바흐의 추측](https://www.acmicpc.net/problem/6588)
 * [소수의 연속합](https://www.acmicpc.net/problem/1644)
-* [비숍](https://www.acmicpc.net/problem/1799)
 * [일곱 난쟁이](https://www.acmicpc.net/problem/2309)
