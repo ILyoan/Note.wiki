@@ -7,5 +7,3 @@
 ## 문제 풀어보기
 
 * [종이의 개수](https://www.acmicpc.net/problem/1780)
-* [별찍기 10](https://www.acmicpc.net/problem/2447)
-* [별찍기 11](https://www.acmicpc.net/problem/2448)
