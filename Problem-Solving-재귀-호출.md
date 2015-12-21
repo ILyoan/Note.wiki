@@ -7,4 +7,6 @@
 ## 문제 풀어보기
 
 * [하노이 탑 이동 순서](https://www.acmicpc.net/problem/11729)
+* [별찍기 10](https://www.acmicpc.net/problem/2447)
+* [별찍기 11](https://www.acmicpc.net/problem/2448)
 * [괄호의 값 (중급)](https://www.acmicpc.net/problem/2504)
