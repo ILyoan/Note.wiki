@@ -11,3 +11,6 @@
 * [비슷한 단어](https://www.acmicpc.net/problem/2607)
 
 * [OX퀴즈](https://www.acmicpc.net/problem/8958)
+
+* [분해합](https://www.acmicpc.net/problem/2231)
+
