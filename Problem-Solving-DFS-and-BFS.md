@@ -14,5 +14,6 @@
 * [나이트의 이동](https://www.acmicpc.net/problem/7562)
 * [미로탐색](https://www.acmicpc.net/problem/2178)
 * [안전영역](https://www.acmicpc.net/problem/2468)
+* [숨바꼭질](https://www.acmicpc.net/problem/1697)
 * [DSLR](https://www.acmicpc.net/problem/9019)
 * [빙산](https://www.acmicpc.net/problem/2573)
