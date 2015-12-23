@@ -19,7 +19,6 @@
 * [운동](https://www.acmicpc.net/problem/1956)
 * [타임머신](https://www.acmicpc.net/problem/11657)
 * [웜홀](https://www.acmicpc.net/problem/1865)
-* [연결요소](https://www.acmicpc.net/problem/11724)
 * [바이러스](https://www.acmicpc.net/problem/2606)
 * [작업](https://www.acmicpc.net/problem/2056)
 * [줄세우기](https://www.acmicpc.net/problem/2252)
