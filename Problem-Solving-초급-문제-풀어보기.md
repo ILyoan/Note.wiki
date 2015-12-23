@@ -9,3 +9,5 @@
 * [경비원](https://www.acmicpc.net/problem/2564)
 * [빙고](https://www.acmicpc.net/problem/2578)
 * [비슷한 단어](https://www.acmicpc.net/problem/2607)
+
+* [OX퀴즈](https://www.acmicpc.net/problem/8958)
