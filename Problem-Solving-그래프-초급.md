@@ -13,7 +13,6 @@
 
 ## 문제 풀어보기
 
-* [작업](https://www.acmicpc.net/problem/2056)
 * [미로탐색](https://www.acmicpc.net/problem/2178)
 * [타임머신](https://www.acmicpc.net/problem/11657)
 * [웜홀](https://www.acmicpc.net/problem/1865)
@@ -23,4 +22,4 @@
 * [안전영역](https://www.acmicpc.net/problem/2468)
 * [연결요소](https://www.acmicpc.net/problem/11724)
 * [바이러스](https://www.acmicpc.net/problem/2606)
-
+* [작업](https://www.acmicpc.net/problem/2056)
