@@ -13,6 +13,7 @@
 * [DNA](https://www.acmicpc.net/problem/1969)
 * [분해합](https://www.acmicpc.net/problem/2231)
 * [두찌수열](https://www.acmicpc.net/problem/8922)
+* [박스](https://www.acmicpc.net/problem/9455)
 
 
 
