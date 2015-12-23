@@ -7,6 +7,7 @@
 ## 문제 풀어보기
 
 * [날짜계산](https://www.acmicpc.net/problem/1476)
+* [분해합](https://www.acmicpc.net/problem/2231)
 * [덩치](https://www.acmicpc.net/problem/7568)
 * [숫자 야구](https://www.acmicpc.net/problem/2503)
 * [골드바흐의 추측](https://www.acmicpc.net/problem/6588)
