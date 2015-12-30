@@ -3,7 +3,6 @@
 * [숫자의 개수](https://www.acmicpc.net/problem/2577)
 * [1로 만들기](https://www.acmicpc.net/problem/1463)
 * [싸이클](https://www.acmicpc.net/problem/2526)
-* [직사각형](https://www.acmicpc.net/problem/2527)
 * [지능형 기차](https://www.acmicpc.net/problem/2455)
 * [색종이](https://www.acmicpc.net/problem/2563)
 * [경비원](https://www.acmicpc.net/problem/2564)
