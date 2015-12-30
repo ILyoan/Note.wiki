@@ -12,6 +12,7 @@
 * [알파벳](https://www.acmicpc.net/problem/1987)
 * [1,2,3 더하기](https://www.acmicpc.net/problem/9095)
 * [나이트의 이동](https://www.acmicpc.net/problem/7562)
+* [1로 만들기](https://www.acmicpc.net/problem/1463)
 * [미로탐색](https://www.acmicpc.net/problem/2178)
 * [영역구하기](https://www.acmicpc.net/problem/2583)
 * [안전영역](https://www.acmicpc.net/problem/2468)
