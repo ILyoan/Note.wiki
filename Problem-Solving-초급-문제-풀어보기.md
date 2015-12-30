@@ -10,7 +10,6 @@
 * [OX퀴즈](https://www.acmicpc.net/problem/8958)
 * [DNA](https://www.acmicpc.net/problem/1969)
 * [분해합](https://www.acmicpc.net/problem/2231)
-* [두찌수열](https://www.acmicpc.net/problem/8922)
 * [박스](https://www.acmicpc.net/problem/9455)
 * [유레카 이론](https://www.acmicpc.net/problem/10448)
 
