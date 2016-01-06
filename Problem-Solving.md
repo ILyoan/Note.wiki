@@ -37,3 +37,7 @@
 ## 모범 답안
 
 https://github.com/ILyoan/MySnippets/tree/master/problem-solving/acmicpc.net
+
+## 슬라이드
+
+* [초급](https://slides.com/ilyoan/pscp)
