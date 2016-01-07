@@ -40,4 +40,4 @@ https://github.com/ILyoan/MySnippets/tree/master/problem-solving/acmicpc.net
 
 ## 슬라이드
 
-* [초급](https://slides.com/ilyoan/pscp)
+* [기초](https://slides.com/ilyoan/pscp)
